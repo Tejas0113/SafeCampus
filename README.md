@@ -1,20 +1,47 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+
+# 🛡️ SafeCampus AI
+
+### Cybersecurity Awareness & Scam-Education Prototype
+
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Express](https://img.shields.io/badge/Express-161b22?style=for-the-badge&logo=express&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-0ea5e9?style=for-the-badge)
+
+[**Security Policy**](./SECURITY.md) · [**MIT License**](./LICENSE)
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+> **Status:** Early prototype (server + entry shell). For the actively developed, full-stack cybercrime defense and scam-intelligence platform, see [**S.P.E.A.R.**](https://github.com/Tejas0113/S.P.E.A.R.).
 
-View your app in AI Studio: https://ai.studio/apps/e060724b-2489-4349-a448-3ab0c61df329
+## Overview
 
-## Run Locally
+**SafeCampus AI** is an early prototype for a cybersecurity awareness and education platform aimed at students, families, and senior citizens — combining server-side Gemini scam analysis with structured safety lessons and emergency resources.
 
-**Prerequisites:**  Node.js
+## Project Structure
 
+- `server.ts` — Express server shell and API entrypoint
+- `index.html` — Frontend HTML shell
+- `metadata.json` — App metadata and declared capabilities
+- `vite.config.ts` / `tsconfig.json` — Build and TypeScript configuration
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Local Setup
+
+```bash
+git clone https://github.com/Tejas0113/SafeCampus.git
+cd SafeCampus
+cp .env.example .env
+npm install
+npm run dev
+```
+
+## Roadmap
+
+- Expand client UI modules or consolidate educational flows into [`S.P.E.A.R.`](https://github.com/Tejas0113/S.P.E.A.R.)
+- Add automated unit tests and rate limiting for analysis endpoints
+
+## License
+
+Licensed under the **MIT License** — see [LICENSE](./LICENSE).
